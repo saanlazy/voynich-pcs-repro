@@ -1,0 +1,4 @@
+variant,entropy_L2,ambiguity_L2
+shuffle_cores,3.11232235,0.34113165
+shuffle_suffixes,2.19100766,0.18010718
+shuffle_prefixes,1.99536163,0.26520456

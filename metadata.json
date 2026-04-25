@@ -1,0 +1,25 @@
+{
+  "title": "Conditional Structure and Generative Dependencies in Voynich Tokens: A Prefix–Core–Suffix Analysis",
+  "author": "Youngsan Chang",
+  "description": "This preprint quantifies conditional dependencies among prefix, core, and suffix components in Voynich tokens using a Prefix-Core-Suffix decomposition, reports entropy and mutual-information structure, and evaluates deterministic and conditional generators under controlled structure-break tests.",
+  "keywords": [
+    "Voynich Manuscript",
+    "conditional entropy",
+    "mutual information",
+    "generative structure",
+    "prefix-core-suffix"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19754424",
+      "relation": "isSupplementTo",
+      "resource_type": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.19737889",
+      "relation": "isSupplementTo",
+      "resource_type": "doi"
+    }
+  ],
+  "license": "CC-BY-4.0"
+}

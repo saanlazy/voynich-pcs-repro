@@ -1,0 +1,10 @@
+metric,value
+H_core_given_prefix,5.32052862
+H_suffix_given_core,0.83702614
+H_suffix_given_prefix,2.16084825
+H_prefix,4.53991417
+H_core,7.52948375
+H_suffix,2.37220784
+MI_prefix_core,2.20895513
+MI_core_suffix,1.53518169
+MI_prefix_suffix,0.21135959

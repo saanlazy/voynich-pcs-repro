@@ -1,0 +1,4 @@
+task,top1,top3,entropy
+core_from_prefix,0.18134435,0.37079294,5.32052862
+suffix_from_core,0.79110122,0.96891785,0.83702614
+suffix_from_prefix,0.51523915,0.80629271,2.16084825
